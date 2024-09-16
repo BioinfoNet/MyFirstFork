@@ -152,3 +152,12 @@ A die hard Arsenal fan!
 Aspiring Bioinformatician!
 
 
+
+## Okeyo Allan 
+
+**ICIPE**    
+
+Bioinformatics intern    
+
+
+*Learning to grow*
