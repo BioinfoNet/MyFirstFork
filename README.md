@@ -152,3 +152,8 @@ A die hard Arsenal fan!
 Aspiring Bioinformatician!
 
 
+## Nelly Wambui
+
+Bioinformatics Intern 
+
+I am excited
